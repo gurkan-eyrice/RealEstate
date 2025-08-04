@@ -1,0 +1,85 @@
+#############################
+# .NET / Visual Studio
+#############################
+## Build results
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.log
+
+## User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## VS Code
+.vscode/
+.history/
+
+## Visual Studio working folder
+.vs/
+
+## ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+## Others
+_ReSharper*/
+*.ncrunch*
+*.localhistory
+*.DS_Store
+*.sass-cache
+*.class
+*.jar
+*.war
+*.ear
+
+#############################
+# Entity Framework / Dapper / Logs
+#############################
+**/Migrations/
+*.mdf
+*.ldf
+*.db
+*.sqlite
+*.sql
+logs/
+*.log
+
+#############################
+# Configuration Files
+#############################
+appsettings.json
+appsettings.Development.json
+secrets.json
+*.env
+
+#############################
+# Node.js (if frontend uses it)
+#############################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+dist/
+
+#############################
+# Publish Output
+#############################
+publish/
+*.Publish.xml
+*.pubxml
+*.pfx
+
+#############################
+# Others (Optional but useful)
+#############################
+Thumbs.db
+desktop.ini
+*.bak
+*.tmp
+*.old
